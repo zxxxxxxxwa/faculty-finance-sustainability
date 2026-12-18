@@ -1,0 +1,4 @@
+/build/
+/.venv/
+/.repo_pipeline/
+__pycache__/
